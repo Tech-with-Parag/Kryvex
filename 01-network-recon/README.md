@@ -49,6 +49,17 @@ The reconnaissance process will follow these stages:
 5.  Identify running services and versions.
 6.  Document findings and observations.
 
+## Scan Metadata
+
+- Activity: Gateway Host Discovery
+- Scan Date: 1 November 2026
+- Scan Time: Not recorded
+- Target: 10.0.2.2
+- Tool: Nmap 7.98
+- Documentation Date: 03 December 2026
+
+Note: The scan was performed on 1 November 2026. The exact execution time was not preserved. This documentation was published later as part of the KRYVEX portfolio.
+
 ## Initial Host Discovery
 
 ### Target
